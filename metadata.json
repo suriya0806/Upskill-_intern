@@ -1,0 +1,6 @@
+{
+  "name": "Agriculture Crop Production Prediction",
+  "description": "An AI-powered dashboard and predictive system for agricultural crop production in India using a trained regression model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

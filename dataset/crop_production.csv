@@ -1,0 +1,75 @@
+State_Name,District_Name,Crop_Year,Season,Crop,Area,Production
+Uttar Pradesh,Bulandshahr,2020,Rabi,Wheat,45000,185000
+Uttar Pradesh,Aligarh,2020,Rabi,Wheat,52000,210000
+Uttar Pradesh,Meerut,2020,Rabi,Wheat,38000,158000
+Uttar Pradesh,Bulandshahr,2020,Kharif,Rice,35000,105000
+Uttar Pradesh,Aligarh,2020,Kharif,Rice,31000,91000
+Uttar Pradesh,Bareilly,2020,Whole Year,Sugarcane,60000,4600000
+Uttar Pradesh,Meerut,2020,Whole Year,Sugarcane,75000,5800000
+Punjab,Ludhiana,2020,Rabi,Wheat,95000,456000
+Punjab,Patiala,2020,Rabi,Wheat,88000,418000
+Punjab,Amritsar,2020,Rabi,Wheat,78000,366000
+Punjab,Ludhiana,2020,Kharif,Rice,92000,340000
+Punjab,Patiala,2020,Kharif,Rice,85000,310000
+Punjab,Bathinda,2020,Kharif,Rice,70000,245000
+Tamil Nadu,Thanjavur,2020,Kharif,Rice,55000,198000
+Tamil Nadu,Thanjavur,2020,Rabi,Rice,48000,172000
+Tamil Nadu,Coimbatore,2020,Kharif,Maize,22000,68000
+Tamil Nadu,Salem,2020,Whole Year,Sugarcane,15000,1220000
+Tamil Nadu,Madurai,2020,Kharif,Rice,28000,95000
+Maharashtra,Nashik,2020,Whole Year,Sugarcane,42000,3250000
+Maharashtra,Pune,2020,Whole Year,Sugarcane,38000,2900000
+Maharashtra,Aurangabad,2020,Kharif,Cotton,65000,125000
+Maharashtra,Nagpur,2020,Kharif,Cotton,58000,110000
+Maharashtra,Nashik,2020,Kharif,Maize,30000,85000
+West Bengal,Bardhaman,2020,Kharif,Rice,80000,272000
+West Bengal,Bardhaman,2020,Summer,Rice,25000,95000
+West Bengal,Murshidabad,2020,Kharif,Rice,75000,248000
+West Bengal,Nadia,2020,Kharif,Jute,45000,540000
+West Bengal,Hooghly,2020,Kharif,Jute,38000,460000
+Andhra Pradesh,Guntur,2020,Kharif,Rice,42000,148000
+Andhra Pradesh,Nellore,2020,Kharif,Rice,38000,135000
+Andhra Pradesh,Guntur,2020,Kharif,Cotton,50000,105000
+Andhra Pradesh,Kurnool,2020,Kharif,Maize,35000,108000
+Andhra Pradesh,Chittoor,2020,Whole Year,Sugarcane,12000,940000
+Rajasthan,Jaipur,2020,Rabi,Wheat,25000,88000
+Rajasthan,Sri Ganganagar,2020,Rabi,Wheat,70000,266000
+Rajasthan,Alwar,2020,Kharif,Maize,18000,42000
+Rajasthan,Kota,2020,Kharif,Soyabean,32000,58000
+Uttar Pradesh,Bulandshahr,2021,Rabi,Wheat,46000,192000
+Uttar Pradesh,Aligarh,2021,Rabi,Wheat,53000,218000
+Uttar Pradesh,Meerut,2021,Rabi,Wheat,39000,165000
+Uttar Pradesh,Bulandshahr,2021,Kharif,Rice,36000,110000
+Uttar Pradesh,Aligarh,2021,Kharif,Rice,32000,96000
+Uttar Pradesh,Bareilly,2021,Whole Year,Sugarcane,62000,4800000
+Uttar Pradesh,Meerut,2021,Whole Year,Sugarcane,76000,5950000
+Punjab,Ludhiana,2021,Rabi,Wheat,96000,468000
+Punjab,Patiala,2021,Rabi,Wheat,89000,428000
+Punjab,Amritsar,2021,Rabi,Wheat,79000,375000
+Punjab,Ludhiana,2021,Kharif,Rice,93000,348000
+Punjab,Patiala,2021,Kharif,Rice,86000,318000
+Punjab,Bathinda,2021,Kharif,Rice,71000,252000
+Tamil Nadu,Thanjavur,2021,Kharif,Rice,56000,205000
+Tamil Nadu,Thanjavur,2021,Rabi,Rice,49000,178000
+Tamil Nadu,Coimbatore,2021,Kharif,Maize,23000,72000
+Tamil Nadu,Salem,2021,Whole Year,Sugarcane,16000,1310000
+Tamil Nadu,Madurai,2021,Kharif,Rice,29000,101000
+Maharashtra,Nashik,2021,Whole Year,Sugarcane,43000,3360000
+Maharashtra,Pune,2021,Whole Year,Sugarcane,39000,3010000
+Maharashtra,Aurangabad,2021,Kharif,Cotton,66000,129000
+Maharashtra,Nagpur,2021,Kharif,Cotton,59000,114000
+Maharashtra,Nashik,2021,Kharif,Maize,31000,89000
+West Bengal,Bardhaman,2021,Kharif,Rice,81000,280000
+West Bengal,Bardhaman,2021,Summer,Rice,26000,101000
+West Bengal,Murshidabad,2021,Kharif,Rice,76000,255000
+West Bengal,Nadia,2021,Kharif,Jute,46000,560000
+West Bengal,Hooghly,2021,Kharif,Jute,39000,480000
+Andhra Pradesh,Guntur,2021,Kharif,Rice,43000,154000
+Andhra Pradesh,Nellore,2021,Kharif,Rice,39000,141000
+Andhra Pradesh,Guntur,2021,Kharif,Cotton,51000,109000
+Andhra Pradesh,Kurnool,2021,Kharif,Maize,36000,113000
+Andhra Pradesh,Chittoor,2021,Whole Year,Sugarcane,13000,1030000
+Rajasthan,Jaipur,2021,Rabi,Wheat,26000,92000
+Rajasthan,Sri Ganganagar,2021,Rabi,Wheat,71000,275000
+Rajasthan,Alwar,2021,Kharif,Maize,19000,45000
+Rajasthan,Kota,2021,Kharif,Soyabean,33000,61000
